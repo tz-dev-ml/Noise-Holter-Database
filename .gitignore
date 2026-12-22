@@ -1,0 +1,12 @@
+.idea/
+.venv/
+.research/
+__pycache__/
+noise-holter-database-*/
+model.tmp
+model.pt
+.ipynb_checkpoints/
+.vscode/
+*.py[cod]
+.DS_Store
+Thumbs.db
