@@ -65,3 +65,8 @@ python -m venv .venv
 Training creates `model.pt`. Testing prints the confusion matrix and error counts. For another prediction, supply a WFDB header and its matching signal file with at least five seconds of 200 Hz ECG. No label is required.
 
 To run the notebook instead, select the same virtual environment as the kernel after installing the dependencies.
+
+
+## Dataset source
+
+Download the [Noise Holter Database v1.0.0 from PhysioNet](https://physionet.org/content/noise-holter-database/1.0.0/) and extract it beside these scripts as `noise-holter-database-1.0.0/`. The project uses its own train/test split, selected by recording ID ranges as described above. The dataset is distributed under the [Open Data Commons Attribution License v1.0](https://opendatacommons.org/licenses/by/1-0/). Please cite the dataset as requested by PhysioNet.
